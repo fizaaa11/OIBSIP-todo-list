@@ -47,16 +47,18 @@ input{
     padding: 10px;
     font-weight: 14px;
 }
-button{
+button {
     border: none;
     outline: none;
-    padding: 16px 50px;
+    padding: 16px 50px;   
     background: #ff5945;
     color: #fff;
     font-size: 16px;
     cursor: pointer;
     border-radius: 40px;
-}
+    flex-shrink: 0;     
+}  
+
 ul li{
     list-style: none;
     font-size: 17px;
@@ -107,6 +109,25 @@ ul li span:hover{
     background: #edeef0;
 
 }
+@media (max-width: 600px) {
+  .row {
+    flex-direction: row;   
+    padding: 5px;
+  }
+
+  input {
+    width: 65%;   
+    margin-bottom: 0;
+    font-size: 14px;
+  }
+
+  button {
+    width: 35%;   
+    padding: 10px;
+    font-size: 14px;
+  }
+}
+
 
 
 
